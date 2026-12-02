@@ -4,7 +4,7 @@
 
 This repository analyses how different oversampling strategies (**SMOTE**, **ADASYN**, **SMOTE-ENN**, **SMOTE-Tomek**) affect the minority classes of a highly imbalanced, 768-dimensional embedding dataset. It combines class-distribution analysis, PCA visualisation, and nearest-neighbour distance analysis to compare the quality and realism of the synthetic samples each method generates.
 
-> Notebook: `Project Phase 2` (Google Colab)
+> Colab Ready Notebook
 
 ---
 
